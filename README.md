@@ -1,6 +1,34 @@
-h1>my introduction!</h1>
-  <p>my name is SAIQA BANO.</p>
-  <p id= "line1">i study in class 8.</p>
-  <p id="line2">i like study games and other things.</p>
-  <p id="line3">my czns name is RIDA and FIZA.</p>
-  <p>there are my favourite czns.</p>
+body {
+    background-color: black;
+}
+
+h1 {
+    font-size: 100px;
+    font-family: sans-serif;
+    font-style: italic;
+    color: yellow;
+}
+
+p {
+    font-style: italic;
+    font-size: 70px;
+    color: pink;
+}
+
+#line1 {
+    color: red;
+}
+
+#line2 {
+    color: skyblue;
+}
+
+#line3 {
+    color: pink;
+}
+p {
+    display: block;
+    font-style: italic;
+    font-size: 70px;
+    color: pink;
+}
